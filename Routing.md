@@ -1,4 +1,4 @@
-Mount the engine at in `config/routes.rb`.
+Mount the engine in `config/routes.rb`.
 
 ```ruby
   # config/routes.rb
