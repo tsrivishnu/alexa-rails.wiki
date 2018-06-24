@@ -1,6 +1,4 @@
-Device address permission consent card can be included in the response of an intent in two ways
-
-From within the intent handler, return the permission consent response.
+From within the intent handler, return the special permission consent response instead of the usual `response` object
 
 ```ruby
 module Alexa
